@@ -13,13 +13,11 @@
       background: radial-gradient(circle at top left, #111, #000);
       color: #f5f5f5;
       min-height: 100vh;
-      overflow-x: hidden;
       display: flex;
       flex-direction: column;
       align-items: center;
     }
 
-    /* INTRO SECTION */
     #intro {
       height: 100vh;
       display: flex;
@@ -62,7 +60,6 @@
       box-shadow: 0 0 25px rgba(255, 255, 255, 0.9);
     }
 
-    /* MAIN CONTENT */
     #content {
       display: none;
       opacity: 0;
@@ -76,6 +73,42 @@
       transition: opacity 0.8s ease;
     }
 
+    /* Profile container like the reference */
+    .profile-card {
+      display: flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 20px 30px;
+      width: 100%;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    }
+
+    .profile-card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 15px;
+      border: 2px solid white;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+      margin-right: 25px;
+    }
+
+    .profile-info h2 {
+      margin: 0;
+      color: white;
+      font-size: 1.6rem;
+      font-weight: 600;
+      text-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+    }
+
+    .profile-info p {
+      margin: 5px 0 0 0;
+      font-size: 0.95rem;
+      color: #ccc;
+    }
+
     .glass-card {
       background: rgba(30, 30, 30, 0.6);
       backdrop-filter: blur(12px);
@@ -84,34 +117,13 @@
       width: 100%;
       box-shadow: 0 0 20px rgba(255, 255, 255, 0.15);
       border: 1px solid rgba(255, 255, 255, 0.1);
-      transition: transform 0.3s ease, box-shadow 0.3s ease;
     }
 
-    .glass-card:hover {
-      transform: scale(1.02);
-      box-shadow: 0 0 25px rgba(255, 255, 255, 0.25);
-    }
-
-    .photo-container {
-      text-align: center;
-    }
-
-    .photo-container img {
-      width: 200px;
-      height: 200px;
-      border-radius: 15px; /* square with smooth edges */
-      border: 3px solid white;
-      object-fit: cover;
-      box-shadow: 0 0 25px rgba(255, 255, 255, 0.4);
-    }
-
-    h2, h3 {
+    .glass-card h2, .glass-card h3 {
       color: white;
       border-left: 5px solid white;
       padding-left: 10px;
       margin-bottom: 10px;
-      letter-spacing: 1px;
-      text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
     }
 
     p, li {
@@ -129,31 +141,24 @@
       margin: 30px 0;
       font-size: 0.9rem;
     }
-
-    /* Responsive */
-    @media (max-width: 800px) {
-      .glass-card {
-        padding: 25px;
-      }
-      #intro h1 {
-        font-size: 2.3rem;
-      }
-    }
   </style>
 </head>
 <body>
 
-  <!-- INTRO -->
   <section id="intro">
     <h1>Welcome to my Autobiography!</h1>
     <p>Click enter to Proceed</p>
     <button onclick="showContent()">Enter</button>
   </section>
 
-  <!-- MAIN CONTENT -->
   <section id="content">
-    <div class="photo-container">
+    <!-- Profile section (like reference) -->
+    <div class="profile-card">
       <img src="jasten.jpg" alt="Justin D. Lucagbo">
+      <div class="profile-info">
+        <h2>Justin D. Lucagbo</h2>
+        <p>18 years old — Ylaya, Marigondon, Lapu-Lapu City</p>
+      </div>
     </div>
 
     <div class="glass-card">
